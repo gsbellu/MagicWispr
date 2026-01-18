@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+debug.log
+*.log
+
+# Environment
+.env
+venv/
+env/
+
+# Google Cloud Credentials
+# IMPORTANT: Never commit your credentials!
+credentials.json
+
+# IDEs
+.vscode/
+.idea/

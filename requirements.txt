@@ -1,0 +1,6 @@
+google-cloud-texttospeech
+keyboard
+pyperclip
+pystray
+Pillow
+
